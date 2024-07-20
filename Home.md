@@ -1,3 +1,20 @@
+# TextSearcher
+
+TextSearcher is a console application that performs the following tasks:
+
+1. Copies multiple text files from a source folder to a destination folder.
+2. Searches for specified text within these copied files.
+3. Displays the results in the console, indicating which files contain the specified text.
+
+## Requirements
+- .NET 8.0 Runtime. You can download it from [Microsoft .NET Downloads](https://dotnet.microsoft.com/download/dotnet/8.0).
+
+## Installation
+1. Download the latest release of TextSearcher from [GitHub Releases](https://github.com/Liska07/TextSearcher/releases).
+2. Extract the downloaded archive.
+3. Navigate to the extracted folder (this is your application folder).
+
+## Application Configuration
 **Note:** This step is optional; you can skip it and enter the data directly into the console application if you prefer.
 
 1. Open the `TextSearcher.dll.config` file in the application folder.
