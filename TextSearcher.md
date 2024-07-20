@@ -1,5 +1,3 @@
-# TextSearcher
-
 TextSearcher is a console application that performs the following tasks:
 
 1. Copies multiple text files from a source folder to a destination folder.
