@@ -47,4 +47,4 @@ When you run the application, it will prompt you to enter the necessary informat
 - **Search Text**: The text you want to search for within the files.
 
 ### Output
-The application will display the results in the console, indicating which files contain the specified text. All resulting information is also duplicated in a file named 'LogFile.txt' created in the application folder.
+The application will display the results in the console, indicating which files contain the specified text. All resulting information is also duplicated in a file named `LogFile.txt` created in the application folder.
