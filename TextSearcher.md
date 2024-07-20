@@ -48,6 +48,3 @@ When you run the application, it will prompt you to enter the necessary informat
 
 ### Output
 The application will display the results in the console, indicating which files contain the specified text. All resulting information is also duplicated in a file named 'LogFile.txt' created in the application folder.
-
-## Documentation
-For the latest and most comprehensive instructions, please refer to the [TextSearcher Wiki](https://github.com/Liska07/TextSearcher/wiki).
