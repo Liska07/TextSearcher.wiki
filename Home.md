@@ -37,7 +37,7 @@ This page provide the key documentation for TextSearcher, a console application 
 3. Save the changes.
 
 ## Running the Application
-1. Navigate to the application folder where TextSearcher.exe is located.
+1. Navigate to the application folder where `TextSearcher.exe` is located.
 2. Double-click on the `TextSearcher.exe` file to run the application.
 
 ### Interactive Mode
