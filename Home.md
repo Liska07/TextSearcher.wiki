@@ -42,9 +42,15 @@ This page provide the key documentation for TextSearcher, a console application 
 
 ### Interactive Mode
 When you run the application, it will prompt you to enter the necessary information if it is not provided in the configuration file:
-- **Source Directory**: The path to the directory where the text files are located.
-- **Destination Directory**: The path to the directory where you want to copy the text files.
-- **Search Text**: The text you want to search for within the files.
+- **Please enter the path to the source folder:** Specify the path to the directory where the text files are located.
+- **Please enter the path to the destination folder:** Specify the path to the directory where you want to copy the text files.
+- **Please enter the text for searching:** Specify the text you want to search for within the files.
+
+Here is how your dialog might look with emphasized user’s answers:
+
+<img src="https://github.com/user-attachments/assets/eeae091d-6847-4c98-a8c2-83e45de74559" alt="Dialog" width="600" />
 
 ### Output
-The application will display the results in the console, indicating which files contain the specified text. All resulting information is also duplicated in a file named `LogFile.txt` created in the application folder.
+The application will display the results in the console, indicating which files contain the specified text. 
+
+All resulting information is also duplicated in a file named `LogFile.txt` created in the application folder.
