@@ -29,7 +29,7 @@ This page provide the key documentation for TextSearcher, a console application 
        <appSettings>
            <add key="SourceDirectory" value="C:\Source" />
            <add key="DestinationDirectory" value="C:\Destination" />
-           <add key="SearchText" value="example text" />
+           <add key="SearchText" value="example" />
            <add key="CaseSensitive" value="false" />
        </appSettings>
    </configuration>
@@ -51,6 +51,19 @@ Here is how your dialog might look with emphasized user’s answers:
 <img src="https://github.com/user-attachments/assets/eeae091d-6847-4c98-a8c2-83e45de74559" alt="Dialog" width="600" />
 
 ### Output
-The application will display the results in the console, indicating which files contain the specified text. 
+Once the application has received information about the directories and the search text (either from the user or the configuration file), it will display the results in the console. The output includes:
+
+- **Copying Process:** Details on the file copying process, including which files were successfully copied and any errors encountered.
+- **Search Results:** Information about which files contain the specified text and any issues that occurred during the file reading process.
+
+Additionally, the application provides a summary of the results in the console under the heading **Results summary**. This summary includes:
+
+- **Total files copied:** The number of files that were successfully copied from the source to the destination directory.
+- **Total files failed to copy:** The number of files that could not be copied due to errors. This entry appears only if there were errors during the copying process.
+- **Total files containing the specified text:** The number of files where the specified search text was found.
+- **Total files failed to read:** The number of files that could not be read, which may affect the search results. This entry appears only if there were errors during the file reading process.
+
+This output helps you verify that the application is functioning correctly and provides insight into the processing of files and search operations. 
 
 All resulting information is also duplicated in a file named `LogFile.txt` created in the application folder.
+
