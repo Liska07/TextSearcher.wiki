@@ -1,4 +1,4 @@
-This page provide the key documentation for TextSearcher, a console application that performs the following tasks:
+This page provide the key documentation for **TextSearcher**, a console application that performs the following tasks:
 
 1. Copies multiple text files from a source folder to a destination folder.
 2. Searches for specified text within these copied files.
@@ -48,13 +48,23 @@ When you run the application, it will prompt you to enter the necessary informat
 
 Here is how your dialog might look with emphasized user’s answers:
 
-<img src="https://github.com/user-attachments/assets/eeae091d-6847-4c98-a8c2-83e45de74559" alt="Dialog" width="600" />
+<img src="https://github.com/user-attachments/assets/eeae091d-6847-4c98-a8c2-83e45de74559" alt="Dialog" width="570" />
 
 ### Output
 Once the application has received information about the directories and the search text (either from the user or the configuration file), it will display the results in the console. The output includes:
 
 - **Copying Process:** Details on the file copying process, including which files were successfully copied and any errors encountered.
 - **Search Results:** Information about which files contain the specified text and any issues that occurred during the file reading process.
+
+Below are examples of how the output might look:
+
+<img src="https://github.com/user-attachments/assets/211ac4c2-cdb2-41b3-b379-62f1b4d3868a" alt="Output" width="500" />
+
+_Example without errors_
+
+<img src="https://github.com/user-attachments/assets/a857dcde-d183-452d-980c-e35dc832b9b8" alt="OutputWithError" width="560" />
+
+_Example with errors_
 
 Additionally, the application provides a summary of the results in the console under the heading **Results summary**. This summary includes:
 
@@ -63,7 +73,17 @@ Additionally, the application provides a summary of the results in the console u
 - **Total files containing the specified text:** The number of files where the specified search text was found.
 - **Total files failed to read:** The number of files that could not be read, which may affect the search results. This entry appears only if there were errors during the file reading process.
 
+Below are examples of how **Results summary** might look:
+
+<img src="https://github.com/user-attachments/assets/5d4425f1-38b8-403c-b8ad-c3616ae432a0" alt="ResultsSummary" width="460" />
+
+_Example without errors_
+
+<img src="https://github.com/user-attachments/assets/694a5bb0-ace6-4533-b576-a735dd94ab31" alt="ResultsSummaryWithError" width="460" />
+
+_Example with errors_
+
 This output helps you verify that the application is functioning correctly and provides insight into the processing of files and search operations. 
 
-All resulting information is also duplicated in a file named `LogFile.txt` created in the application folder.
+All resulting information is also duplicated in a file named `LogFile.txt` created in the application folder after the first run of the application.
 
