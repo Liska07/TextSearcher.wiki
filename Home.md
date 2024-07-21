@@ -60,8 +60,8 @@ The application categorizes the output messages into three types:
 
 Once the application has received information about the directories and the search text (either from the user or the configuration file), it will display the results in the console. The output includes:
 
-- **Copying Process:** Details on the file copying process, including which files were successfully copied and any errors encountered.
-- **Search Results:** Information about which files contain the specified text and any issues that occurred during the file reading process.
+- **Copying process:** Details on the file copying process, including which files were successfully copied and any errors encountered.
+- **Searching process:** Information about which files contain the specified text and any issues that occurred during the file reading process.
 
 Below are examples of how the output might look:
 
@@ -95,4 +95,27 @@ This output helps you verify that the application is functioning correctly and p
 All resulting information is also duplicated in a file named `LogFile.txt` created in the application folder after the first run of the application.
 
 ## Errors and Issues
+* **Application Does Not Start**
+
+If the application fails to start, ensure that .NET 8.0 is installed on your system. Verify the installation by checking your system’s installed programs or by running the command `dotnet --list-sdks` in your terminal or command prompt to confirm that .NET 8.0 is listed.
+
+* **Non-Existent Directories in the Configuration File** 
+
+If the directories specified in the configuration file do not exist, the application will display an error message similar to: _"The directory 'C:\WrongDirectory' specified for 'SourceDirectory' in the 'App.config' file does not exist."_ The application will then prompt you to provide a valid path.
+
+* **User Specifies a Non-Existent Directory** 
+
+If the user provides a path to a directory that does not exist, the application will display an error message similar to: _"The specified source directory does not exist. Please try again (or enter 'Q' to quit)."_ The application will then prompt the user to provide a valid directory path or exit the program by entering 'Q'.
+
+* **Source Directory Contains No Text Files** 
+
+If the specified source directory, whether provided by the user or defined in the configuration file, does not contain any text files, the application will display the following error message: _"No text files found in the source directory for copying."_ The application will then exit.
+
+* **Source and Destination Directories Are the Same**
+
+If the source and destination directories are the same, whether specified by the user or defined in the configuration file, the application will display the following error message: _"The destination directory cannot be the same as the source directory."_ The application will then exit.
+
+* **Errors Occurred During File Copying/Reading** 
+
+If errors arise during the file copying or reading processes, the application will display an error message. This information will also be reflected in the Results Summary.
 
