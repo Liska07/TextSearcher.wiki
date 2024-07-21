@@ -13,7 +13,7 @@ This page provide the key documentation for **TextSearcher**, a console applicat
 3. Navigate to the extracted folder (this is your application folder).
 
 ## Application Configuration
-**Note:** This step is optional; you can skip it and enter the data directly into the console application if you prefer.
+**Note:** This step is optional; you can skip it and enter the data directly into the console application if you prefer. However, using a centralized configuration file simplifies settings management, reduces the likelihood of errors, and facilitates process automation, making the application more efficient and convenient to use.
 
 1. Open the `TextSearcher.dll.config` file in the application folder.
 2. Modify the settings in the `value` attributes according to your needs:
@@ -51,6 +51,13 @@ Here is how your dialog might look with emphasized user’s answers:
 <img src="https://github.com/user-attachments/assets/eeae091d-6847-4c98-a8c2-83e45de74559" alt="Dialog" width="570" />
 
 ### Output
+
+The application categorizes the output messages into three types:
+
+- **INFO:** General information about the application's operations.
+- **WARN:** Warnings about important issues that require attention. 
+- **ERROR:** Errors that may affect the completeness of the search results or impact the application's functionality.
+
 Once the application has received information about the directories and the search text (either from the user or the configuration file), it will display the results in the console. The output includes:
 
 - **Copying Process:** Details on the file copying process, including which files were successfully copied and any errors encountered.
@@ -86,4 +93,6 @@ _Example with errors_
 This output helps you verify that the application is functioning correctly and provides insight into the processing of files and search operations. 
 
 All resulting information is also duplicated in a file named `LogFile.txt` created in the application folder after the first run of the application.
+
+## Errors and Issues
 
