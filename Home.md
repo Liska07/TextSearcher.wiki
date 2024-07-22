@@ -50,6 +50,8 @@ Here is how your dialog might look with emphasized user’s answers:
 
 <img src="https://github.com/user-attachments/assets/eeae091d-6847-4c98-a8c2-83e45de74559" alt="Dialog" width="570" />
 
+_Fig. 1: Example of user interaction with emphasized answers_
+
 ### Output
 
 The application categorizes the output messages into three types:
@@ -67,11 +69,11 @@ Below are examples of how the output might look:
 
 <img src="https://github.com/user-attachments/assets/211ac4c2-cdb2-41b3-b379-62f1b4d3868a" alt="Output" width="500" />
 
-_Example without errors_
+_Fig. 2: Example of output without errors_
 
 <img src="https://github.com/user-attachments/assets/a857dcde-d183-452d-980c-e35dc832b9b8" alt="OutputWithError" width="560" />
 
-_Example with errors_
+_Fig. 3: Example of output with errors_
 
 Additionally, the application provides a summary of the results in the console under the heading **Results summary**. This summary includes:
 
@@ -84,11 +86,11 @@ Below are examples of how **Results summary** might look:
 
 <img src="https://github.com/user-attachments/assets/5d4425f1-38b8-403c-b8ad-c3616ae432a0" alt="ResultsSummary" width="460" />
 
-_Example without errors_
+_Fig. 4: Example of Results summary without errors_
 
 <img src="https://github.com/user-attachments/assets/694a5bb0-ace6-4533-b576-a735dd94ab31" alt="ResultsSummaryWithError" width="460" />
 
-_Example with errors_
+_Fig. 5: Example of Results summary with errors_
 
 This output helps you verify that the application is functioning correctly and provides insight into the processing of files and search operations. 
 
